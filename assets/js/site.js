@@ -5,10 +5,10 @@
 
 const CONFIG = {
   // Portals — staging links for now; switch to mindora.africa subdomains later
-  patientPortalUrl: "https://YOUR-PATIENT-PORTAL",
-  patientSignupUrl: "https://YOUR-PATIENT-SIGNUP",
-  professionalPortalUrl: "https://YOUR-PROFESSIONAL-PORTAL",
-  professionalJoinUrl: "https://YOUR-PROFESSIONAL-JOIN",
+  patientPortalUrl: "https://mindora-staging-app.onrender.com/",
+  patientSignupUrl: "https://mindora-staging-app.onrender.com/",
+  professionalPortalUrl: "https://mindora-staging-pro.onrender.com/",
+  professionalJoinUrl: "https://mindora-staging-pro.onrender.com/",
 
   // Contact form delivery (FormSubmit — no backend needed)
   contactRecipient: "info@mindora.africa",
