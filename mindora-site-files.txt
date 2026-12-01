@@ -1,0 +1,994 @@
+
+##### FILE: about.html
+<!doctype html>
+<html lang="en-KE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — Mindora</title>
+  <meta name="description" content="Mindora is a Kenyan digital mental health platform built around one idea: mental health before crisis.">
+  <link rel="icon" href="assets/images/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <meta name="theme-color" content="#1A365D">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tailwind.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body class="bg-mist font-sans text-ink">
+  <div data-include="header"></div>
+
+  <main id="main">
+    <section class="mx-auto grid max-w-site items-center gap-12 px-5 pb-16 pt-14 lg:grid-cols-2 lg:px-8 lg:pt-20">
+      <div>
+        <h1 class="font-display text-5xl leading-[1.05] sm:text-6xl">Mental health before crisis</h1>
+        <p class="mt-6 max-w-xl text-lg leading-relaxed text-ink/75">Too often, support in Kenya arrives only after a breakdown. Mindora is a Kenyan digital platform built to change that: easy, confidential access to licensed professionals early, while things are still manageable.</p>
+      </div>
+      <div class="grid place-items-center rounded-[2rem] bg-white p-10 sm:p-14"><img src="assets/images/logo-radiant.png" alt="Mindora" class="logo-art w-full max-w-sm" width="480" height="411"></div>
+    </section>
+
+    <!-- Mission, vision, motto -->
+    <section class="mx-auto max-w-site px-5 pb-20 lg:px-8" aria-labelledby="purpose">
+      <h2 id="purpose" class="sr-only">Our mission, vision and motto</h2>
+      <div class="grid gap-6 lg:grid-cols-2">
+        <div class="rounded-[2rem] bg-pine p-8 text-white lg:p-12">
+          <h3 class="text-sm font-medium text-amber">Our mission</h3>
+          <p class="mt-4 font-display text-2xl leading-snug sm:text-3xl">To connect people across Kenya with trusted, licensed professionals, so they can get confidential support early — before struggles become crises.</p>
+        </div>
+        <div class="rounded-[2rem] bg-white p-8 lg:p-12">
+          <h3 class="text-sm font-medium text-honey">Our vision</h3>
+          <p class="mt-4 font-display text-2xl leading-snug sm:text-3xl">A Kenya where caring for your mind is as ordinary as caring for your body — and an Africa where no one waits for a crisis to get support.</p>
+        </div>
+      </div>
+      <div class="mt-6 rounded-[2rem] border border-sage px-8 py-10 text-center lg:py-14">
+        <h3 class="text-sm font-medium text-honey">Our motto</h3>
+        <p class="mt-3 font-display text-4xl font-bold tracking-tight text-pine sm:text-5xl">Mental health before crisis.</p>
+      </div>
+    </section>
+
+    <section class="bg-white">
+      <div class="mx-auto grid max-w-site gap-12 px-5 py-20 lg:grid-cols-3 lg:px-8">
+        <div>
+          <h2 class="font-display text-3xl">What Mindora is</h2>
+          <p class="mt-4 leading-relaxed text-ink/75">A platform that connects you with independent, licensed counsellors and psychologists. We handle check-ins, booking, secure video, messaging and payments. The professionals provide the care.</p>
+        </div>
+        <div>
+          <h2 class="font-display text-3xl">How we verify professionals</h2>
+          <p class="mt-4 leading-relaxed text-ink/75">Every professional uploads their practising licence, national ID and degree certificate. Our team reviews each document before the profile goes live, and any change to qualifications is reviewed again.</p>
+        </div>
+        <div>
+          <h2 class="font-display text-3xl">How we protect your data</h2>
+          <p class="mt-4 leading-relaxed text-ink/75">We treat your information as sensitive personal data under Kenya's Data Protection Act, 2019. You can download your data or ask us to delete your account from your settings at any time.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-site px-5 py-20 lg:px-8">
+      <div class="flex flex-col justify-between gap-6 rounded-3xl bg-dawn p-8 sm:flex-row sm:items-center lg:p-10">
+        <div>
+          <h2 class="font-display text-3xl">Want to work with us?</h2>
+          <p class="mt-2 max-w-xl text-ink/70">Professionals, universities, employers and funders — we'd like to hear from you.</p>
+        </div>
+        <a href="contact.html?topic=partnership" class="rounded-full bg-pine px-7 py-3.5 text-center text-white hover:bg-ink">Get in touch</a>
+      </div>
+    </section>
+  </main>
+
+  <div data-include="footer"></div>
+</body>
+</html>
+##### END FILE: about.html
+
+##### FILE: contact.html
+<!doctype html>
+<html lang="en-KE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact us — Mindora</title>
+  <meta name="description" content="Get in touch with Mindora — for support, for your organization, or to join as a licensed professional.">
+  <link rel="icon" href="assets/images/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <meta name="theme-color" content="#1A365D">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tailwind.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body class="bg-mist font-sans text-ink">
+  <div data-include="header"></div>
+
+  <main id="main">
+    <section class="mx-auto max-w-site px-5 pb-24 pt-14 lg:px-8 lg:pt-20">
+      <div class="grid gap-14 lg:grid-cols-[1fr_1.3fr]">
+
+        <!-- Details -->
+        <div>
+          <h1 class="font-display text-5xl leading-[1.05] sm:text-6xl">Get in touch</h1>
+          <p class="mt-6 max-w-md text-lg text-ink/75">Send us a message and we'll reply by email within one working day. A sentence is enough to start.</p>
+
+          <dl class="mt-10 space-y-6">
+            <div class="border-t border-sage pt-4">
+              <dt class="text-sm text-ink/60">Call</dt>
+              <dd class="mt-1 text-lg"><a href="tel:+254715090771" class="hover:text-pine">+254 715 090 771</a></dd>
+            </div>
+            <div class="border-t border-sage pt-4">
+              <dt class="text-sm text-ink/60">Email</dt>
+              <dd class="mt-1 text-lg" data-contact-email></dd>
+            </div>
+            <div class="border-t border-sage pt-4">
+              <dt class="text-sm text-ink/60">Office</dt>
+              <dd class="mt-1 text-lg">Waiyaki Real Gardens<br>Nairobi, Kenya</dd>
+            </div>
+            <div class="border-t border-sage pt-4">
+              <dt class="text-sm text-ink/60">Follow us</dt>
+              <dd class="mt-3 flex gap-3 text-pine" id="contact-social"></dd>
+            </div>
+          </dl>
+
+          <div class="mt-10 rounded-2xl bg-dawn p-5 text-sm leading-relaxed">
+            <p class="font-medium">In immediate danger or crisis?</p>
+            <p class="mt-1 text-ink/75">Don't wait for a reply. Call <a href="tel:999" class="font-semibold underline">999 or 112</a>, or the Kenya Red Cross on <a href="tel:1199" class="font-semibold underline">1199</a> — free, 24 hours. <a href="resources.html" class="underline">All support lines</a></p>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="rounded-[2rem] bg-white p-7 sm:p-10">
+          <h2 class="font-display text-3xl">Send us a message</h2>
+          <form class="mt-8 grid gap-5" data-contact-form novalidate>
+            <div class="grid gap-5 sm:grid-cols-2">
+              <label class="grid gap-1.5">
+                <span class="text-sm font-medium">Your name</span>
+                <input name="name" required autocomplete="name" class="rounded-xl border border-ink/20 bg-mist/50 px-4 py-3 focus:border-pine focus:outline-none">
+              </label>
+              <label class="grid gap-1.5">
+                <span class="text-sm font-medium">Email</span>
+                <input name="email" type="email" required autocomplete="email" class="rounded-xl border border-ink/20 bg-mist/50 px-4 py-3 focus:border-pine focus:outline-none">
+              </label>
+            </div>
+            <div class="grid gap-5 sm:grid-cols-2">
+              <label class="grid gap-1.5">
+                <span class="text-sm font-medium">Phone <span class="font-normal text-ink/55">(optional)</span></span>
+                <input name="phone" type="tel" autocomplete="tel" placeholder="07XX XXX XXX" class="rounded-xl border border-ink/20 bg-mist/50 px-4 py-3 focus:border-pine focus:outline-none">
+              </label>
+              <label class="grid gap-1.5">
+                <span class="text-sm font-medium">What is this about?</span>
+                <select name="topic" required class="rounded-xl border border-ink/20 bg-mist/50 px-4 py-3 focus:border-pine focus:outline-none">
+                  <option value="support">Support for myself or someone close</option>
+                  <option value="organization">My organization or institution</option>
+                  <option value="professional">Joining as a professional</option>
+                  <option value="partnership">Partnership or funding</option>
+                  <option value="media">Media</option>
+                  <option value="other">Something else</option>
+                </select>
+              </label>
+            </div>
+            <label class="grid gap-1.5">
+              <span class="text-sm font-medium">Message</span>
+              <textarea name="message" rows="6" required class="rounded-xl border border-ink/20 bg-mist/50 px-4 py-3 focus:border-pine focus:outline-none"></textarea>
+              <span class="text-xs text-ink/55">Please keep personal health details brief here — you can share more privately with a professional in a session.</span>
+            </label>
+
+            <!-- Spam trap: leave hidden -->
+            <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
+
+            <label class="flex items-start gap-3 text-sm text-ink/75">
+              <input type="checkbox" name="consent" required class="mt-1 h-4 w-4 accent-pine">
+              <span>I agree that Mindora may use these details to reply to my message.</span>
+            </label>
+
+            <div class="flex flex-wrap items-center gap-4">
+              <button type="submit" class="rounded-full bg-pine px-7 py-3.5 text-white hover:bg-ink disabled:opacity-60">Send message</button>
+              <p data-status role="status" aria-live="polite" class="text-sm"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-include="footer"></div>
+
+  <script>
+    // Social icons on the light contact page
+    document.addEventListener("DOMContentLoaded", () => {
+      const wrap = document.getElementById("contact-social");
+      if (!wrap) return;
+      wrap.innerHTML = socialLinks().replaceAll("border-white/25", "border-pine/40").replaceAll("hover:bg-white/10", "hover:bg-mist");
+      wrap.querySelectorAll("[data-soon]").forEach((a) => a.addEventListener("click", (e) => e.preventDefault()));
+    });
+  </script>
+</body>
+</html>
+##### END FILE: contact.html
+
+##### FILE: get-started.html
+<!doctype html>
+<html lang="en-KE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get started — Mindora</title>
+  <meta name="description" content="Start with Mindora on the web portal today — WhatsApp and USSD coming soon. Licensed professionals can apply to join.">
+  <link rel="icon" href="assets/images/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <meta name="theme-color" content="#1A365D">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tailwind.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body class="bg-mist font-sans text-ink">
+  <div data-include="header"></div>
+
+  <main id="main">
+    <section class="mx-auto max-w-site px-5 pb-10 pt-14 lg:px-8 lg:pt-20">
+      <h1 class="max-w-3xl font-display text-5xl leading-[1.05] sm:text-6xl">Get started with Mindora</h1>
+      <p class="mt-6 max-w-xl text-lg text-ink/75">Choose the side that fits you. Looking for support, or a licensed professional ready to see clients.</p>
+    </section>
+
+    <!-- Patient side -->
+    <section class="mx-auto max-w-site px-5 py-10 lg:px-8" aria-labelledby="patients">
+      <div class="rounded-[2rem] bg-white p-8 lg:p-12">
+        <h2 id="patients" class="font-display text-4xl">I'm looking for support</h2>
+        <p class="mt-3 max-w-xl text-ink/70">Three ways to reach Mindora. The web portal is open now; WhatsApp and USSD are being built.</p>
+
+        <div class="mt-10 grid gap-6 lg:grid-cols-3">
+          <div class="rounded-3xl bg-mist p-7">
+            <div class="flex items-center justify-between gap-3">
+              <h3 class="font-display text-2xl">Web portal</h3>
+              <span class="rounded-full bg-pine px-3 py-1 text-xs text-white">Available</span>
+            </div>
+            <ul class="mt-4 space-y-2 text-ink/75">
+              <li>Wellbeing check-in</li>
+              <li>Choose and book a professional</li>
+              <li>Secure video sessions</li>
+              <li>Messages between sessions</li>
+            </ul>
+            <div class="mt-7 grid gap-2">
+              <a data-link="patient-signup" href="#" class="rounded-full bg-pine px-5 py-3 text-center text-white hover:bg-ink">Create an account</a>
+              <a data-link="patient-portal" href="#" class="rounded-full border border-pine px-5 py-3 text-center text-pine hover:bg-white">Sign in</a>
+            </div>
+          </div>
+
+          <div class="rounded-3xl border border-ink/10 p-7">
+            <div class="flex items-center justify-between gap-3">
+              <h3 class="font-display text-2xl">WhatsApp</h3>
+              <span class="rounded-full bg-dawn px-3 py-1 text-xs text-honey">Coming soon</span>
+            </div>
+            <ul class="mt-4 space-y-2 text-ink/60">
+              <li>Check-in by chat</li>
+              <li>Book a session</li>
+              <li>Pay by M-Pesa prompt</li>
+              <li>Continue on the web portal anytime</li>
+            </ul>
+            <div class="mt-7 grid gap-2">
+              <span class="btn-disabled rounded-full border border-ink/30 px-5 py-3 text-center" aria-disabled="true">Chat on WhatsApp</span>
+            </div>
+          </div>
+
+          <div class="rounded-3xl border border-ink/10 p-7">
+            <div class="flex items-center justify-between gap-3">
+              <h3 class="font-display text-2xl">USSD</h3>
+              <span class="rounded-full bg-dawn px-3 py-1 text-xs text-honey">Coming soon</span>
+            </div>
+            <ul class="mt-4 space-y-2 text-ink/60">
+              <li>Works on any phone</li>
+              <li>No internet needed</li>
+              <li>Request a call-back or booking</li>
+              <li>Pay by M-Pesa prompt</li>
+            </ul>
+            <div class="mt-7 grid gap-2">
+              <span class="btn-disabled rounded-full border border-ink/30 px-5 py-3 text-center" aria-disabled="true">Short code to be announced</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="mt-8 text-sm text-ink/60">Want to know when WhatsApp and USSD go live? <a href="contact.html?topic=support" class="text-pine underline">Send us a message</a>.</p>
+      </div>
+    </section>
+
+    <!-- Professional side -->
+    <section class="mx-auto max-w-site px-5 pb-24 pt-10 lg:px-8" aria-labelledby="pros">
+      <div class="grid gap-10 rounded-[2rem] bg-pine p-8 text-white lg:grid-cols-[1.2fr_1fr] lg:p-12">
+        <div>
+          <h2 id="pros" class="font-display text-4xl">I'm a licensed professional</h2>
+          <p class="mt-4 max-w-xl text-white/80">Counsellors and psychologists see clients online through Mindora. You set your focus areas, languages, fee and availability; Mindora handles booking, video links, reminders and payments.</p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a data-link="pro-join" href="#" class="rounded-full bg-white px-6 py-3 text-pine hover:bg-dawn">Apply to join</a>
+            <a data-link="pro-portal" href="#" class="rounded-full border border-white/70 px-6 py-3 hover:bg-white/10">Professional sign in</a>
+          </div>
+        </div>
+        <div>
+          <h3 class="font-display text-2xl">How verification works</h3>
+          <ol class="mt-4 list-decimal space-y-3 pl-5 text-white/85">
+            <li>Create your professional account.</li>
+            <li>Upload your practising licence, national ID and degree certificate.</li>
+            <li>Our team reviews your documents and accepts or asks for more.</li>
+            <li>Accept the professional agreement and go live in the directory.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-include="footer"></div>
+</body>
+</html>
+##### END FILE: get-started.html
+
+##### FILE: how-it-works.html
+<!doctype html>
+<html lang="en-KE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How it works — Mindora</title>
+  <meta name="description" content="How Mindora works: check in, choose a verified professional, meet online, and keep going at your pace.">
+  <link rel="icon" href="assets/images/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <meta name="theme-color" content="#1A365D">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tailwind.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body class="bg-mist font-sans text-ink">
+  <div data-include="header"></div>
+
+  <main id="main">
+    <section class="mx-auto max-w-site px-5 pb-12 pt-14 lg:px-8 lg:pt-20">
+      <h1 class="max-w-3xl font-display text-5xl leading-[1.05] sm:text-6xl">How Mindora works</h1>
+      <p class="mt-6 max-w-xl text-lg text-ink/75">Four steps from your first message to ongoing support.</p>
+    </section>
+
+    <section class="mx-auto max-w-site px-5 pb-16 lg:px-8">
+      <ol class="grid gap-6 lg:grid-cols-2">
+        <li class="rounded-[2rem] bg-white p-8 lg:p-10">
+          <span class="font-display text-3xl text-pine">01</span>
+          <h2 class="mt-3 font-display text-3xl">Reach out</h2>
+          <p class="mt-3 text-ink/75">Create an account on the web portal, or send us a message if you'd like to talk first. WhatsApp and USSD are coming soon.</p>
+        </li>
+        <li class="rounded-[2rem] bg-white p-8 lg:p-10">
+          <span class="font-display text-3xl text-pine">02</span>
+          <h2 class="mt-3 font-display text-3xl">Check in and choose</h2>
+          <p class="mt-3 text-ink/75">A short wellbeing check-in helps you see where you are. Then browse verified professionals by focus area, language, experience and fee.</p>
+        </li>
+        <li class="rounded-[2rem] bg-white p-8 lg:p-10">
+          <span class="font-display text-3xl text-pine">03</span>
+          <h2 class="mt-3 font-display text-3xl">Meet online</h2>
+          <p class="mt-3 text-ink/75">Book a time and pay before your session. A secure video link appears in your portal shortly before it starts, and you get an email reminder the day before.</p>
+        </li>
+        <li class="rounded-[2rem] bg-white p-8 lg:p-10">
+          <span class="font-display text-3xl text-pine">04</span>
+          <h2 class="mt-3 font-display text-3xl">Continue</h2>
+          <p class="mt-3 text-ink/75">Book again with the same professional, message them securely between sessions, and check in whenever you like to see how things are changing.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="bg-white">
+      <div class="mx-auto max-w-site px-5 py-20 lg:px-8">
+        <h2 class="font-display text-4xl">Common questions</h2>
+        <div class="mt-10 divide-y divide-sage/60 border-y border-sage/60">
+          <details class="group py-5">
+            <summary class="cursor-pointer list-none font-display text-2xl">How much does a session cost?</summary>
+            <p class="mt-3 max-w-2xl text-ink/75">Each professional sets their own fee, and you see it before you book. Student rates are available, and some employers and institutions cover part or all of the cost.</p>
+          </details>
+          <details class="group py-5">
+            <summary class="cursor-pointer list-none font-display text-2xl">Who are the professionals?</summary>
+            <p class="mt-3 max-w-2xl text-ink/75">Independent counsellors and psychologists licensed to practise in Kenya. We check each one's licence, national ID and qualifications before they can take bookings.</p>
+          </details>
+          <details class="group py-5">
+            <summary class="cursor-pointer list-none font-display text-2xl">Is it confidential?</summary>
+            <p class="mt-3 max-w-2xl text-ink/75">Yes. Your sessions and messages are between you and your professional. If your employer covers your sessions, they only see anonymised totals — never your name.</p>
+          </details>
+          <details class="group py-5">
+            <summary class="cursor-pointer list-none font-display text-2xl">Is Mindora for emergencies?</summary>
+            <p class="mt-3 max-w-2xl text-ink/75">No. If you or someone else is in immediate danger, call 999 or 112, or the Kenya Red Cross on 1199. See <a href="resources.html" class="text-pine underline">all support lines</a>.</p>
+          </details>
+        </div>
+        <a href="get-started.html" class="mt-10 inline-block rounded-full bg-pine px-7 py-3.5 text-white hover:bg-ink">Get started</a>
+      </div>
+    </section>
+  </main>
+
+  <div data-include="footer"></div>
+</body>
+</html>
+##### END FILE: how-it-works.html
+
+##### FILE: index.html
+<!doctype html>
+<html lang="en-KE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mindora — confidential online mental health care in Kenya</title>
+  <meta name="description" content="Start with a free screening. A clinician then reviews it with you and recommends the right care: counselling, psychology or psychiatry, by video, paid by M-Pesa.">
+  <meta property="og:title" content="Mindora — confidential online mental health care in Kenya">
+  <meta property="og:description" content="Start with a free screening. A clinician then reviews it with you and recommends the right care: counselling, psychology or psychiatry, by video, paid by M-Pesa.">
+  <meta property="og:site_name" content="Mindora">
+  <meta property="og:locale" content="en_KE">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://mindora.africa/assets/images/logo-radiant.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/images/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <meta name="theme-color" content="#1A365D">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tailwind.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <style>
+    /* On phones and tablets the breathing guide sits above the hero text, in the page flow,
+       instead of floating in the corner where longer text can run underneath it. */
+    @media (max-width: 1023px) {
+      [data-breath] { position: relative !important; top: auto !important; right: auto !important; align-self: flex-end; margin-bottom: 1.5rem; }
+    }
+  </style>
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body class="bg-mist font-sans text-ink">
+  <div data-include="header"></div>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="px-3 pt-3 sm:px-5 sm:pt-5">
+      <div class="photo relative min-h-[88vh] rounded-[2rem]">
+        <img src="assets/images/hero-home.jpg" alt="" class="absolute inset-0" fetchpriority="high">
+        <div class="absolute inset-0 bg-gradient-to-r from-ink/80 via-ink/45 to-ink/10"></div>
+
+        <div class="relative mx-auto flex min-h-[88vh] max-w-site flex-col justify-end px-6 pb-12 pt-24 text-white lg:px-10 lg:pb-16">
+          <div class="absolute right-6 top-8 breath lg:right-10 lg:top-12" data-breath aria-hidden="true">
+            <div class="breath__ring"></div>
+            <div class="breath__label"><span class="in">Breathe in</span><span class="out">Breathe out</span></div>
+          </div>
+
+          <p class="inline-flex w-fit rounded-full border border-white/40 px-4 py-1.5 text-sm text-white/90">Calmness</p>
+          <p class="mt-6 text-amber">Your mind matters</p>
+          <h1 class="mt-3 max-w-3xl font-display text-5xl leading-[1.02] sm:text-6xl lg:text-7xl">Confidential online<br>mental health care</h1>
+          <p class="mt-6 max-w-xl text-lg leading-relaxed text-white/85">Start with a free screening. A clinician then reviews it with you and recommends the right care, whether that is counselling, psychology or psychiatry. You meet by video, and pay by M-Pesa.</p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a data-link="patient-signup" href="get-started.html" class="rounded-full bg-white px-7 py-3.5 text-pine hover:bg-dawn">Start the free screening</a>
+            <a data-link="patient-portal" href="get-started.html" class="rounded-full border border-white/60 px-7 py-3.5 hover:bg-white/10">Book triage · KES 500</a>
+          </div>
+          <p class="mt-4 max-w-xl text-sm text-white/80">Everyone starts with the free screening, then a triage. Have a university or promo code? Enter it when you create your account.</p>
+          <div class="mt-12 flex flex-wrap items-center justify-between gap-4 border-t border-white/20 pt-5 text-sm text-white/80">
+            <ul class="flex flex-wrap gap-x-8 gap-y-2"><li>Confidential</li><li>Online, by video and chat</li><li>Pay by M-Pesa</li></ul>
+            <a href="#next" class="hover:text-white">Scroll</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prices. Typed by hand: change them here whenever they change in the admin Prices page. -->
+    <section id="prices" class="scroll-mt-20 bg-white">
+      <div class="mx-auto grid max-w-site gap-12 px-5 py-16 lg:grid-cols-2 lg:px-8 lg:py-24">
+        <div>
+          <p class="text-sm font-medium text-honey">Clear prices</p>
+          <h2 class="mt-3 font-display text-4xl leading-tight sm:text-5xl">Free to start,<br>fixed prices after</h2>
+          <p class="mt-6 max-w-xl text-lg leading-relaxed text-ink/75">The screening is free. A triage is where a clinician reads your answers, chats with you and recommends the right care. The triage fee is taken off your first session, so you do not pay it twice.</p>
+          <p class="mt-4 max-w-xl text-ink/70">We aim to reply to a triage within 2 hours, between 8am and 8pm East Africa Time. If your answers suggest you may be in danger, the triage is free and goes to the front of the queue.</p>
+          <a data-link="patient-signup" href="get-started.html" class="mt-8 inline-block rounded-full bg-pine px-7 py-3.5 text-white hover:bg-ink">Start the free screening</a>
+        </div>
+        <div>
+          <ul class="divide-y divide-sage/50 border-y border-sage/50">
+            <li class="flex items-baseline justify-between py-4"><span class="font-medium">Screening</span><span class="font-display text-2xl">Free</span></li>
+            <li class="flex items-baseline justify-between py-4"><span class="font-medium">Triage</span><span class="font-display text-2xl">KES 500</span></li>
+            <li class="flex items-baseline justify-between py-4"><span class="font-medium">Counselling session</span><span class="font-display text-2xl">KES 2,500</span></li>
+            <li class="flex items-baseline justify-between py-4"><span class="font-medium">Psychology session</span><span class="font-display text-2xl">KES 4,000</span></li>
+            <li class="flex items-baseline justify-between py-4"><span class="font-medium">Psychiatry, first visit</span><span class="font-display text-2xl">KES 7,500</span></li>
+            <li class="flex items-baseline justify-between py-4"><span class="font-medium">Psychiatry, follow-up</span><span class="font-display text-2xl">KES 5,000</span></li>
+          </ul>
+          <p class="mt-4 text-sm text-ink/70">Prices are fixed by Mindora and shown again before you pay. Pay by M-Pesa. Students can ask about student prices and programme cover when they sign up.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Who we are -->
+    <section id="next" class="scroll-mt-20">
+      <div class="mx-auto grid max-w-site gap-12 px-5 py-20 lg:grid-cols-2 lg:px-8 lg:py-28">
+        <div>
+          <p class="text-sm font-medium text-honey">Who we are</p>
+          <h2 class="mt-3 font-display text-4xl leading-tight sm:text-5xl">A calmer way to<br>care for your mind</h2>
+          <p class="mt-6 max-w-xl text-lg leading-relaxed text-ink/75">
+            Mindora exists on a simple idea — that getting support should feel ordinary, safe and unhurried. We are a small practice of registered therapists in Nairobi. We work with individuals, couples, families and teams, and we do it in whatever way suits you: in our rooms, or by video from wherever you are. No waiting lists you never hear back from, no being passed between people. You speak to someone, and then you keep speaking to them.
+          </p>
+          <a href="about.html" class="mt-8 inline-block border-b border-pine pb-0.5 text-pine hover:border-ink hover:text-ink">Meet the practice</a>
+          <ul class="mt-12 grid gap-6 sm:grid-cols-3">
+            <li class="border-t-2 border-sage pt-4 font-medium">Registered therapists</li>
+            <li class="border-t-2 border-sage pt-4 font-medium">In person or online</li>
+            <li class="border-t-2 border-sage pt-4 font-medium">Confidential by law and by practice</li>
+          </ul>
+        </div>
+        <div class="grid grid-cols-2 gap-4">
+          <div class="photo aspect-[3/4] rounded-3xl"><img src="assets/images/consultation-room.jpg" alt="A chair and small table beside a window in a quiet, warmly lit room" loading="lazy"></div>
+          <div class="photo mt-12 aspect-[3/4] rounded-3xl"><img src="assets/images/conversation.jpg" alt="Two women sitting across a table in conversation by a window" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Steps -->
+    <section class="bg-white" data-steps>
+      <div class="mx-auto max-w-site px-5 py-20 lg:px-8 lg:py-28">
+        <p class="text-sm font-medium text-honey">Simple process</p>
+        <h2 class="mt-3 max-w-2xl font-display text-4xl leading-tight sm:text-5xl">Getting support,<br>made easy</h2>
+
+        <div role="tablist" aria-label="Getting support, made easy" class="mt-10 grid grid-cols-2 gap-x-6 sm:grid-cols-4">
+          <button role="tab" id="tab-1" aria-controls="panel-1" class="step-tab flex items-baseline justify-between border-b-2 border-sage/40 py-4 text-left text-ink/55">Screen<span class="step-num font-display">01</span></button>
+          <button role="tab" id="tab-2" aria-controls="panel-2" class="step-tab flex items-baseline justify-between border-b-2 border-sage/40 py-4 text-left text-ink/55">Triage<span class="step-num font-display">02</span></button>
+          <button role="tab" id="tab-3" aria-controls="panel-3" class="step-tab flex items-baseline justify-between border-b-2 border-sage/40 py-4 text-left text-ink/55">Book<span class="step-num font-display">03</span></button>
+          <button role="tab" id="tab-4" aria-controls="panel-4" class="step-tab flex items-baseline justify-between border-b-2 border-sage/40 py-4 text-left text-ink/55">Continue<span class="step-num font-display">04</span></button>
+        </div>
+
+        <div role="tabpanel" id="panel-1" aria-labelledby="tab-1" class="mt-10 grid items-center gap-10 lg:grid-cols-2">
+          <div>
+            <h3 class="font-display text-3xl">Take the free screening</h3>
+            <p class="mt-4 max-w-md text-lg leading-relaxed text-ink/75">Answer twenty short questions about how you have been feeling. It takes 5 to 10 minutes, it is free, and your answers are confidential. It is a screening, not a diagnosis.</p>
+          </div>
+          <div class="photo aspect-[16/11] rounded-3xl"><img src="assets/images/step-reach-out.jpg" alt="A person's hands holding a phone, mid-message" loading="lazy"></div>
+        </div>
+        <div role="tabpanel" id="panel-2" aria-labelledby="tab-2" class="mt-10 grid items-center gap-10 lg:grid-cols-2" hidden>
+          <div>
+            <h3 class="font-display text-3xl">Talk it through in a triage</h3>
+            <p class="mt-4 max-w-md text-lg leading-relaxed text-ink/75">A clinician reads your answers and chats with you, then recommends the right kind of care and how soon you should be seen. The KES 500 triage fee is taken off your first session.</p>
+          </div>
+          <div class="photo aspect-[16/11] rounded-3xl"><img src="assets/images/step-match.jpg" alt="Two women standing together, laughing" loading="lazy"></div>
+        </div>
+        <div role="tabpanel" id="panel-3" aria-labelledby="tab-3" class="mt-10 grid items-center gap-10 lg:grid-cols-2" hidden>
+          <div>
+            <h3 class="font-display text-3xl">Book your session</h3>
+            <p class="mt-4 max-w-md text-lg leading-relaxed text-ink/75">Choose a verified professional who offers the care your triage recommended, pick a time and pay by M-Pesa. You join by video from wherever you are.</p>
+          </div>
+          <div class="photo aspect-[16/11] rounded-3xl"><img src="assets/images/step-meet.jpg" alt="A therapist and a client sitting facing each other in a bright room" loading="lazy"></div>
+        </div>
+        <div role="tabpanel" id="panel-4" aria-labelledby="tab-4" class="mt-10 grid items-center gap-10 lg:grid-cols-2" hidden>
+          <div>
+            <h3 class="font-display text-3xl">Keep going at your pace</h3>
+            <p class="mt-4 max-w-md text-lg leading-relaxed text-ink/75">A regular slot with the same therapist, for as long as it helps. You decide when you're ready to stop.</p>
+          </div>
+          <div class="photo aspect-[16/11] rounded-3xl"><img src="assets/images/step-continue.jpg" alt="A woman sitting on a quiet path outdoors, thinking" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="mx-auto max-w-site px-5 py-20 lg:px-8 lg:py-28">
+      <div class="flex flex-wrap items-end justify-between gap-6">
+        <div>
+          <p class="text-sm font-medium text-honey">Ways we can help</p>
+          <h2 class="mt-3 max-w-xl font-display text-4xl leading-tight sm:text-5xl">Care shaped around<br>who's in the room</h2>
+        </div>
+        <a href="services.html" class="border-b border-pine pb-0.5 text-pine hover:border-ink hover:text-ink">See all services</a>
+      </div>
+      <ul class="mt-12 divide-y divide-sage/50 border-y border-sage/50">
+        <li><a href="services.html#individual" class="group grid gap-2 py-7 sm:grid-cols-[1fr_1.4fr] sm:gap-10">
+          <span class="font-display text-2xl group-hover:text-pine">Individual therapy</span>
+          <span class="text-ink/70">Weekly one-to-one sessions with a registered therapist, in our Nairobi rooms or by video.</span></a></li>
+        <li><a href="services.html#couples-family" class="group grid gap-2 py-7 sm:grid-cols-[1fr_1.4fr] sm:gap-10">
+          <span class="font-display text-2xl group-hover:text-pine">Couples &amp; family therapy</span>
+          <span class="text-ink/70">Sessions for partners or families, focused on the patterns between you rather than on any one person.</span></a></li>
+        <li><a href="services.html#group" class="group grid gap-2 py-7 sm:grid-cols-[1fr_1.4fr] sm:gap-10">
+          <span class="font-display text-2xl group-hover:text-pine">Group therapy</span>
+          <span class="text-ink/70">A small facilitated group meeting weekly — often the fastest way to stop feeling like the only one.</span></a></li>
+        <li><a href="services.html#teen-youth" class="group grid gap-2 py-7 sm:grid-cols-[1fr_1.4fr] sm:gap-10">
+          <span class="font-display text-2xl group-hover:text-pine">Teen &amp; youth counselling</span>
+          <span class="text-ink/70">Counselling for ages 12 to 17, with parents kept appropriately involved but not in the room.</span></a></li>
+      </ul>
+    </section>
+
+    <!-- What to expect -->
+    <section class="bg-white">
+      <div class="mx-auto grid max-w-site gap-12 px-5 py-20 lg:grid-cols-[1fr_2fr] lg:px-8 lg:py-28">
+        <div>
+          <p class="text-sm font-medium text-honey">What to expect</p>
+          <h2 class="mt-3 font-display text-4xl leading-tight sm:text-5xl">Everything you need in<br>one steady place</h2>
+          <a href="contact.html" class="mt-8 inline-block rounded-full bg-pine px-7 py-3.5 text-white hover:bg-ink">Book a first session</a>
+        </div>
+        <div class="grid gap-x-10 gap-y-10 sm:grid-cols-2">
+          <div class="border-t border-sage pt-5"><h3 class="font-display text-2xl">Confidential</h3><p class="mt-2 text-ink/70">What you say stays between you and your therapist. The few legal exceptions are explained to you in your first session, before anything else.</p></div>
+          <div class="border-t border-sage pt-5"><h3 class="font-display text-2xl">Sessions that hold</h3><p class="mt-2 text-ink/70">A regular slot with the same therapist each week, so you're not re-explaining yourself to someone new.</p></div>
+          <div class="border-t border-sage pt-5"><h3 class="font-display text-2xl">In the room or online</h3><p class="mt-2 text-ink/70">Come to our rooms in Nairobi, or join by video. You can switch between the two whenever it suits you.</p></div>
+          <div class="border-t border-sage pt-5"><h3 class="font-display text-2xl">Not only for individuals</h3><p class="mt-2 text-ink/70">Couples, families, groups and workplace teams — the same practice, the same therapists.</p></div>
+          <div class="border-t border-sage pt-5"><h3 class="font-display text-2xl">A clear first step</h3><p class="mt-2 text-ink/70">One conversation before you commit to anything, so you know who you'd be seeing and what it would cost.</p></div>
+          <div class="border-t border-sage pt-5"><h3 class="font-display text-2xl">No pressure to continue</h3><p class="mt-2 text-ink/70">You decide how long you come for. Ending is a normal part of therapy, not a failure of it.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ways to reach us (patient channels) -->
+    <section class="bg-dawn">
+      <div class="mx-auto max-w-site px-5 py-20 lg:px-8 lg:py-24">
+        <h2 class="max-w-2xl font-display text-4xl leading-tight sm:text-5xl">Start in the way that suits you</h2>
+        <p class="mt-4 max-w-xl text-lg text-ink/75">Use the web portal today. WhatsApp and USSD are on the way, so you'll be able to start from any phone.</p>
+        <div class="mt-12 grid gap-6 lg:grid-cols-3">
+          <div class="rounded-3xl bg-white p-8">
+            <h3 class="font-display text-2xl">Web portal</h3>
+            <p class="mt-3 text-ink/70">Check in, book a session, join by video and message your therapist.</p>
+            <div class="mt-6 flex flex-wrap gap-3">
+              <a data-link="patient-signup" href="#" class="rounded-full bg-pine px-5 py-2.5 text-white hover:bg-ink">Create an account</a>
+              <a data-link="patient-portal" href="#" class="rounded-full border border-pine px-5 py-2.5 text-pine hover:bg-mist">Sign in</a>
+            </div>
+          </div>
+          <div class="rounded-3xl border border-ink/10 bg-white/60 p-8">
+            <div class="flex items-center justify-between gap-3"><h3 class="font-display text-2xl">WhatsApp</h3><span class="rounded-full bg-mist px-3 py-1 text-xs text-honey">Coming soon</span></div>
+            <p class="mt-3 text-ink/70">Take a check-in, book and pay through a chat on WhatsApp.</p>
+            <span class="btn-disabled mt-6 inline-block rounded-full border border-ink/30 px-5 py-2.5" aria-disabled="true">Chat on WhatsApp</span>
+          </div>
+          <div class="rounded-3xl border border-ink/10 bg-white/60 p-8">
+            <div class="flex items-center justify-between gap-3"><h3 class="font-display text-2xl">USSD</h3><span class="rounded-full bg-mist px-3 py-1 text-xs text-honey">Coming soon</span></div>
+            <p class="mt-3 text-ink/70">Dial a short code from any phone — no smartphone or data needed.</p>
+            <span class="btn-disabled mt-6 inline-block rounded-full border border-ink/30 px-5 py-2.5" aria-disabled="true">Short code to be announced</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Organizations -->
+    <section class="bg-pine text-white">
+      <div class="mx-auto grid max-w-site items-center gap-12 px-5 py-20 lg:grid-cols-2 lg:px-8 lg:py-28">
+        <div>
+          <p class="text-sm font-medium text-amber">For organizations</p>
+          <h2 class="mt-3 font-display text-4xl leading-tight sm:text-5xl">Support your people<br>before it becomes urgent</h2>
+          <p class="mt-6 max-w-xl text-lg leading-relaxed text-white/80">We work with Kenyan employers on employee assistance, wellness workshops and manager training — practical support that reaches staff early, delivered by the same therapists who see clients in our rooms.</p>
+          <a href="organizations.html" class="mt-8 inline-block rounded-full bg-white px-7 py-3.5 text-pine hover:bg-dawn">Explore corporate programmes</a>
+        </div>
+        <div class="photo aspect-[16/11] rounded-3xl"><img src="assets/images/organizations.jpg" alt="A team gathered around a table in a daylit meeting room" loading="lazy"></div>
+      </div>
+    </section>
+
+    <!-- Professionals -->
+    <section class="mx-auto max-w-site px-5 py-16 lg:px-8">
+      <div class="flex flex-col justify-between gap-6 rounded-3xl border border-sage p-8 sm:flex-row sm:items-center lg:p-10">
+        <div>
+          <h2 class="font-display text-3xl">Are you a registered therapist?</h2>
+          <p class="mt-2 max-w-xl text-ink/70">Join Mindora to see clients online, set your own availability, and get paid through the platform. Session prices are fixed by Mindora.</p>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <a data-link="pro-join" href="#" class="rounded-full bg-pine px-6 py-3 text-white hover:bg-ink">Apply to join</a>
+          <a data-link="pro-portal" href="#" class="rounded-full border border-pine px-6 py-3 text-pine hover:bg-white">Professional sign in</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="mx-auto max-w-site px-5 pb-16 lg:px-8">
+      <div class="photo rounded-[2rem]">
+        <img src="assets/images/cta-home.jpg" alt="" class="absolute inset-0" loading="lazy">
+        <div class="relative bg-ink/50 px-8 py-20 text-center text-white sm:px-16">
+          <p class="text-sm font-medium text-amber">Take the first step</p>
+          <h2 class="mt-3 font-display text-4xl leading-tight sm:text-5xl">Start feeling<br>better today</h2>
+          <p class="mx-auto mt-4 max-w-md text-lg text-white/85">You don't have to do this alone. Getting in touch takes a minute.</p>
+          <div class="mt-8 flex flex-wrap justify-center gap-3">
+            <a href="contact.html" class="rounded-full bg-white px-7 py-3.5 text-pine hover:bg-dawn">Get in touch</a>
+            <a href="how-it-works.html" class="rounded-full border border-white/70 px-7 py-3.5 hover:bg-white/10">How it works</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Crisis -->
+    <section class="mx-auto max-w-site px-5 pb-20 lg:px-8">
+      <div class="flex flex-col justify-between gap-4 rounded-3xl bg-dawn p-6 sm:flex-row sm:items-center lg:p-8">
+        <div>
+          <p class="font-medium">In immediate danger or crisis? Call <a href="tel:999" class="underline">999 or 112</a>, or the Kenya Red Cross on <a href="tel:1199" class="underline">1199</a> — free, 24 hours.</p>
+          <p class="mt-1 text-sm text-ink/70">Mindora is not an emergency service. If you or someone else is in immediate danger, call the numbers above.</p>
+        </div>
+        <a href="resources.html" class="shrink-0 rounded-full border border-pine px-5 py-2.5 text-pine hover:bg-white">All support lines</a>
+      </div>
+    </section>
+  </main>
+
+  <div data-include="footer"></div>
+</body>
+</html>
+##### END FILE: index.html
+
+##### FILE: organizations.html
+<!doctype html>
+<html lang="en-KE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>For organizations — Mindora</title>
+  <meta name="description" content="Employee assistance, wellness workshops and manager training for Kenyan employers and institutions, with anonymised reporting.">
+  <link rel="icon" href="assets/images/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <meta name="theme-color" content="#1A365D">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tailwind.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body class="bg-mist font-sans text-ink">
+  <div data-include="header"></div>
+
+  <main id="main">
+    <section class="bg-pine text-white">
+      <div class="mx-auto grid max-w-site items-center gap-12 px-5 py-16 lg:grid-cols-2 lg:px-8 lg:py-24">
+        <div>
+          <h1 class="font-display text-5xl leading-[1.05] sm:text-6xl">Support your people before it becomes urgent</h1>
+          <p class="mt-6 max-w-xl text-lg text-white/80">Programmes for employers, universities and institutions that reach people early — delivered by verified, licensed professionals.</p>
+          <a href="contact.html?topic=organization" class="mt-8 inline-block rounded-full bg-white px-7 py-3.5 text-pine hover:bg-dawn">Talk to us about your team</a>
+        </div>
+        <div class="photo aspect-[16/11] rounded-3xl"><img src="assets/images/organizations.jpg" alt="A team gathered around a table in a daylit meeting room" loading="lazy"></div>
+      </div>
+    </section>
+
+    <div class="mx-auto max-w-site px-5 py-20 lg:px-8">
+      <section id="employee-assistance" class="scroll-mt-24 grid gap-6 border-t border-sage py-12 lg:grid-cols-[1fr_1.6fr]">
+        <h2 class="font-display text-4xl">Employee assistance</h2>
+        <div>
+          <p class="text-lg leading-relaxed text-ink/75">Your people join with an enrolment code and book sessions with any verified professional. You choose how much of each session the organization covers.</p>
+          <ul class="mt-5 space-y-2 text-ink/75">
+            <li>Confidential sessions for staff, online</li>
+            <li>Wellbeing check-ins and early support</li>
+            <li>Aggregate reporting: enrolment, sessions used and spend — never names</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="workshops" class="scroll-mt-24 grid gap-6 border-t border-sage py-12 lg:grid-cols-[1fr_1.6fr]">
+        <h2 class="font-display text-4xl">Wellness workshops</h2>
+        <div>
+          <p class="text-lg leading-relaxed text-ink/75">Practical 60–90 minute sessions, online or on site, led by a licensed professional.</p>
+          <ul class="mt-5 space-y-2 text-ink/75">
+            <li>Burnout and resilience</li>
+            <li>Managing stress and anxiety at work</li>
+            <li>Exam and academic pressure, for universities</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="manager-training" class="scroll-mt-24 grid gap-6 border-y border-sage py-12 lg:grid-cols-[1fr_1.6fr]">
+        <h2 class="font-display text-4xl">Manager training</h2>
+        <div>
+          <p class="text-lg leading-relaxed text-ink/75">Help managers notice early signs of distress, start a supportive conversation, and know where to refer — without becoming counsellors themselves.</p>
+          <ul class="mt-5 space-y-2 text-ink/75">
+            <li>Spotting early warning signs</li>
+            <li>Having the first conversation</li>
+            <li>Referral pathways and confidentiality</li>
+          </ul>
+        </div>
+      </section>
+
+      <div class="mt-16 flex flex-col justify-between gap-6 rounded-3xl bg-dawn p-8 sm:flex-row sm:items-center lg:p-10">
+        <div>
+          <h2 class="font-display text-3xl">Plan a programme for your team</h2>
+          <p class="mt-2 max-w-xl text-ink/70">Tell us your team size and what you're seeing. We'll come back with options and pricing.</p>
+        </div>
+        <a href="contact.html?topic=organization" class="rounded-full bg-pine px-7 py-3.5 text-center text-white hover:bg-ink">Get in touch</a>
+      </div>
+    </div>
+  </main>
+
+  <div data-include="footer"></div>
+</body>
+</html>
+##### END FILE: organizations.html
+
+##### FILE: resources.html
+<!doctype html>
+<html lang="en-KE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crisis and support lines — Mindora</title>
+  <meta name="description" content="Emergency and support lines in Kenya. Mindora is not an emergency service.">
+  <link rel="icon" href="assets/images/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <meta name="theme-color" content="#1A365D">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tailwind.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body class="bg-mist font-sans text-ink">
+  <div data-include="header"></div>
+
+  <main id="main">
+    <section class="mx-auto max-w-site px-5 pb-10 pt-14 lg:px-8 lg:pt-20">
+      <h1 class="max-w-3xl font-display text-5xl leading-[1.05] sm:text-6xl">If you need help right now</h1>
+      <p class="mt-6 max-w-xl text-lg text-ink/75">Mindora is not an emergency service. If you or someone else is in immediate danger, call one of these numbers now.</p>
+    </section>
+
+    <section class="mx-auto max-w-site px-5 pb-24 lg:px-8">
+      <ul class="grid gap-5 md:grid-cols-2">
+        <li class="rounded-[2rem] bg-ink p-8 text-white">
+          <h2 class="font-display text-2xl">Emergency services</h2>
+          <p class="mt-2 text-white/75">Police, ambulance and fire. Free, 24 hours.</p>
+          <p class="mt-5 flex gap-4 font-display text-4xl"><a href="tel:999" class="underline-offset-4 hover:underline">999</a><a href="tel:112" class="underline-offset-4 hover:underline">112</a></p>
+        </li>
+        <li class="rounded-[2rem] bg-white p-8">
+          <h2 class="font-display text-2xl">Kenya Red Cross</h2>
+          <p class="mt-2 text-ink/70">Toll-free support, any time.</p>
+          <p class="mt-5 font-display text-4xl text-pine"><a href="tel:1199" class="underline-offset-4 hover:underline">1199</a></p>
+        </li>
+        <li class="rounded-[2rem] bg-white p-8">
+          <h2 class="font-display text-2xl">Befrienders Kenya</h2>
+          <p class="mt-2 text-ink/70">Emotional support for people in distress. Weekdays, 9am–5pm.</p>
+          <p class="mt-5 font-display text-4xl text-pine"><a href="tel:+254722178177" class="underline-offset-4 hover:underline">+254 722 178 177</a></p>
+        </li>
+        <li class="rounded-[2rem] bg-white p-8">
+          <h2 class="font-display text-2xl">NACADA helpline</h2>
+          <p class="mt-2 text-ink/70">Alcohol and drug counselling and treatment referrals. Free, 24 hours.</p>
+          <p class="mt-5 font-display text-4xl text-pine"><a href="tel:1192" class="underline-offset-4 hover:underline">1192</a></p>
+        </li>
+      </ul>
+      <p class="mt-10 max-w-2xl text-ink/70">When you're safe and ready, Mindora can connect you with a licensed professional for ongoing support. <a href="get-started.html" class="text-pine underline">Get started</a></p>
+    </section>
+  </main>
+
+  <div data-include="footer"></div>
+</body>
+</html>
+##### END FILE: resources.html
+
+##### FILE: services.html
+<!doctype html>
+<html lang="en-KE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services for individuals — Mindora</title>
+  <meta name="description" content="Individual, couples and family, group, and teen and youth sessions with licensed professionals, online across Kenya.">
+  <link rel="icon" href="assets/images/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <meta name="theme-color" content="#1A365D">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tailwind.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body class="bg-mist font-sans text-ink">
+  <div data-include="header"></div>
+
+  <main id="main">
+    <section class="mx-auto max-w-site px-5 pb-12 pt-14 lg:px-8 lg:pt-20">
+      <h1 class="max-w-3xl font-display text-5xl leading-[1.05] sm:text-6xl">Care shaped around who's in the room</h1>
+      <p class="mt-6 max-w-xl text-lg text-ink/75">Every session is with an independent, licensed professional, online. Fees are set by each professional and shown before you book; student rates are available.</p>
+      <nav aria-label="Services" class="mt-8 flex flex-wrap gap-2 text-sm">
+        <a href="#individual" class="rounded-full border border-ink/20 px-4 py-2 hover:border-pine hover:text-pine">Individual</a>
+        <a href="#couples-family" class="rounded-full border border-ink/20 px-4 py-2 hover:border-pine hover:text-pine">Couples &amp; family</a>
+        <a href="#group" class="rounded-full border border-ink/20 px-4 py-2 hover:border-pine hover:text-pine">Group</a>
+        <a href="#teen-youth" class="rounded-full border border-ink/20 px-4 py-2 hover:border-pine hover:text-pine">Teen &amp; youth</a>
+      </nav>
+    </section>
+
+    <div class="mx-auto max-w-site space-y-6 px-5 pb-24 lg:px-8">
+      <section id="individual" class="scroll-mt-24 grid gap-8 rounded-[2rem] bg-white p-8 lg:grid-cols-[1fr_1.4fr] lg:p-12">
+        <div class="photo aspect-[4/3] rounded-3xl"><img src="assets/images/service-individual.jpg" alt="A person on a video call with a counsellor" loading="lazy"></div>
+        <div>
+          <h2 class="font-display text-4xl">Individual therapy</h2>
+          <p class="mt-4 text-lg leading-relaxed text-ink/75">Regular one-to-one sessions for stress, anxiety, low mood, burnout, grief, relationships, or a feeling that something isn't right. Start with a short check-in so you can choose a professional whose focus matches what you're facing.</p>
+          <ul class="mt-6 grid gap-2 text-ink/75 sm:grid-cols-2">
+            <li>50–60 minute video sessions</li><li>The same professional each time</li>
+            <li>Secure messages between sessions</li><li>Reminders before every session</li>
+          </ul>
+          <a href="get-started.html" class="mt-8 inline-block rounded-full bg-pine px-6 py-3 text-white hover:bg-ink">Get started</a>
+        </div>
+      </section>
+
+      <section id="couples-family" class="scroll-mt-24 grid gap-8 rounded-[2rem] bg-white p-8 lg:grid-cols-[1fr_1.4fr] lg:p-12">
+        <div class="photo aspect-[4/3] rounded-3xl"><img src="assets/images/service-couples.jpg" alt="Two people sitting together on a sofa, talking" loading="lazy"></div>
+        <div>
+          <h2 class="font-display text-4xl">Couples &amp; family therapy</h2>
+          <p class="mt-4 text-lg leading-relaxed text-ink/75">Sessions for partners or families, focused on the patterns between you rather than on any one person. Useful for communication, conflict, big transitions, or rebuilding trust.</p>
+          <ul class="mt-6 grid gap-2 text-ink/75 sm:grid-cols-2">
+            <li>Join together or from separate locations</li><li>Professionals trained in couples and family work</li>
+          </ul>
+          <a href="get-started.html" class="mt-8 inline-block rounded-full bg-pine px-6 py-3 text-white hover:bg-ink">Get started</a>
+        </div>
+      </section>
+
+      <section id="group" class="scroll-mt-24 grid gap-8 rounded-[2rem] bg-white p-8 lg:grid-cols-[1fr_1.4fr] lg:p-12">
+        <div class="photo aspect-[4/3] rounded-3xl"><img src="assets/images/service-group.jpg" alt="A small group of people sitting in a circle" loading="lazy"></div>
+        <div>
+          <h2 class="font-display text-4xl">Group therapy</h2>
+          <p class="mt-4 text-lg leading-relaxed text-ink/75">A small group led by a verified professional, meeting regularly around a shared experience — exam stress, workplace burnout, grief, or new parenthood. Members appear by first name or pseudonym only.</p>
+          <ul class="mt-6 grid gap-2 text-ink/75 sm:grid-cols-2">
+            <li>Always led by a licensed professional</li><li>Lower cost than one-to-one sessions</li>
+          </ul>
+          <a href="contact.html?topic=support" class="mt-8 inline-block rounded-full bg-pine px-6 py-3 text-white hover:bg-ink">Ask about upcoming groups</a>
+        </div>
+      </section>
+
+      <section id="teen-youth" class="scroll-mt-24 grid gap-8 rounded-[2rem] bg-white p-8 lg:grid-cols-[1fr_1.4fr] lg:p-12">
+        <div class="photo aspect-[4/3] rounded-3xl"><img src="assets/images/service-youth.jpg" alt="A teenager sitting outdoors with headphones, looking calm" loading="lazy"></div>
+        <div>
+          <h2 class="font-display text-4xl">Teen &amp; youth counselling</h2>
+          <p class="mt-4 text-lg leading-relaxed text-ink/75">Counselling for ages 12 to 17 with professionals experienced in working with young people. A parent or guardian gives consent and is kept appropriately involved, while the young person has their own space to talk.</p>
+          <ul class="mt-6 grid gap-2 text-ink/75 sm:grid-cols-2">
+            <li>Parent or guardian consent required</li><li>Clear agreement on what is shared with parents</li>
+          </ul>
+          <a href="contact.html?topic=support" class="mt-8 inline-block rounded-full bg-pine px-6 py-3 text-white hover:bg-ink">Talk to us first</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div data-include="footer"></div>
+</body>
+</html>
+##### END FILE: services.html
+
+##### FILE: tailwind.build.cjs
+// Build config: reuses the theme in assets/js/tw-config.js.
+// Rebuild after adding Tailwind classes to any page (standalone CLI v3.4.17):
+//   ~/Downloads/Mindora-Health/tools/tailwindcss -c tailwind.build.cjs -i tailwind.input.css -o assets/css/tailwind.css --minify
+const fs = require("fs");
+const vm = require("vm");
+const ctx = { tailwind: {} };
+vm.runInNewContext(fs.readFileSync(__dirname + "/assets/js/tw-config.js", "utf8"), ctx);
+module.exports = {
+  ...(ctx.tailwind.config || {}),
+  content: ["./*.html", "./assets/js/*.js"],
+};
+##### END FILE: tailwind.build.cjs
+
+##### FILE: tailwind.input.css
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+##### END FILE: tailwind.input.css
+css
+images
+js
+
+assets/css:
+styles.css
+tailwind.css
+
+assets/images:
+README.txt
+apple-touch-icon.png
+consultation-room.jpg
+conversation.jpg
+cta-home.jpg
+favicon.png
+hero-home.jpg
+logo-full-white.png
+logo-mark.png
+logo-radiant.png
+organizations.jpg
+step-continue.jpg
+step-match.jpg
+step-meet.jpg
+step-reach-out.jpg
+
+assets/js:
+site.js
+tw-config.js

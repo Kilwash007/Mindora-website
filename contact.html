@@ -116,6 +116,7 @@
     document.addEventListener("DOMContentLoaded", () => {
       const wrap = document.getElementById("contact-social");
       if (!wrap) return;
+      if (!Object.values(CONFIG.social).some(Boolean)) { wrap.closest("div").remove(); return; }
       wrap.innerHTML = socialLinks().replaceAll("border-white/25", "border-pine/40").replaceAll("hover:bg-white/10", "hover:bg-mist");
       wrap.querySelectorAll("[data-soon]").forEach((a) => a.addEventListener("click", (e) => e.preventDefault()));
     });

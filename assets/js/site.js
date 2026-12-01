@@ -5,18 +5,18 @@
 
 const CONFIG = {
   // Portals — staging links for now; switch to mindora.africa subdomains later
-  patientPortalUrl: "https://mindora-staging-app.onrender.com/",
-  patientSignupUrl: "https://mindora-staging-app.onrender.com/",
-  professionalPortalUrl: "https://mindora-staging-pro.onrender.com/",
-  professionalJoinUrl: "https://mindora-staging-pro.onrender.com/",
+  patientPortalUrl: "https://YOUR-PATIENT-PORTAL",
+  patientSignupUrl: "https://YOUR-PATIENT-SIGNUP",
+  professionalPortalUrl: "https://YOUR-PROFESSIONAL-PORTAL",
+  professionalJoinUrl: "https://YOUR-PROFESSIONAL-JOIN",
 
   // Contact form delivery (FormSubmit — no backend needed)
-  contactRecipient: "linda.kilwanda@mindora.africa",
+  contactRecipient: "info@mindora.africa",
 
   // Contact details shown in the footer and contact page
   phone: "+254 715 090 771",
   phoneHref: "tel:+254715090771",
-  emails: ["info@mindora.africa", "kilwanda.josh@mindora.africa"],
+  emails: ["info@mindora.africa"],
   address: ["Waiyaki Real Gardens", "Nairobi, Kenya"],
 
   // Social links — paste the URLs when ready; empty = shown as "coming soon"
@@ -152,6 +152,7 @@ function renderHeader() {
 /* ---------- Footer ---------- */
 function socialLinks(extraClass = "") {
   return Object.entries({ linkedin: "LinkedIn", tiktok: "TikTok", instagram: "Instagram" })
+    .filter(([key]) => CONFIG.social[key])
     .map(([key, name]) => {
       const url = CONFIG.social[key];
       const attrs = url
@@ -187,7 +188,7 @@ function renderFooter() {
         <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           ${col("Care", NAV[0].children)}
           ${col("Organizations", NAV[1].children)}
-          ${col("Mindora", [["About", "about.html"], ["How it works", "how-it-works.html"], ["Get started", "get-started.html"], ["Contact", "contact.html"]])}
+          ${col("Mindora", [["About", "about.html"], ["How it works", "how-it-works.html"], ["Get started", "get-started.html"], ["Contact", "contact.html"], ["Terms", "terms.html"], ["Privacy", "privacy.html"]])}
           ${col("Support", [["Crisis resources", "resources.html"], ["Patient portal", CONFIG.patientPortalUrl], ["Professional portal", CONFIG.professionalPortalUrl]])}
         </div>
       </div>
@@ -199,7 +200,7 @@ function renderFooter() {
       </div>
 
       <div class="mt-10 flex flex-col justify-between gap-3 border-t border-white/10 pt-6 text-sm text-white/50 sm:flex-row">
-        <p>© <span data-year></span> Mindora. All rights reserved.</p>
+        <p>© <span data-year></span> Mindora Limited. All rights reserved.</p>
         <p>Mindora is not an emergency service.</p>
       </div>
     </div>
