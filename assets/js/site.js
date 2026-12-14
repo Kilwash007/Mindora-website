@@ -16,7 +16,7 @@ const CONFIG = {
 
   // Mindora Stories on Substack — paste the publication URL when it exists
   // (e.g. "https://mindorastories.substack.com"). Empty = subscribe button hidden.
-  substackUrl: "",
+  substackUrl: "https://mindoraadmin.substack.com",
 
   // Contact form delivery (FormSubmit — no backend needed)
   contactRecipient: "info@mindora.africa",
