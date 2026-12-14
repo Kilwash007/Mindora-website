@@ -28,7 +28,32 @@
           <p class="mt-6 max-w-xl text-lg text-white/80">Programmes for employers, universities and institutions that reach people early — delivered by verified, licensed professionals.</p>
           <a href="contact.html?topic=organization" class="mt-8 inline-block rounded-full bg-white px-7 py-3.5 text-pine hover:bg-dawn">Talk to us about your team</a>
         </div>
-        <div class="photo aspect-[16/11] rounded-3xl"><img src="assets/images/organizations.jpg" alt="A team gathered around a table in a daylit meeting room" loading="lazy"></div>
+        <div class="photo aspect-[16/11] rounded-3xl"><img src="assets/images/staff-workshop.jpg" alt="Colleagues sitting in a circle during a staff wellbeing session" loading="lazy"></div>
+      </div>
+    </section>
+
+    <!-- The problem -->
+    <section class="mx-auto grid max-w-site items-center gap-12 px-5 pt-20 lg:grid-cols-2 lg:px-8">
+      <div class="photo aspect-[16/11] rounded-3xl"><img src="assets/images/burnout-at-work.jpg" alt="A woman at her office desk with her head in her hands while colleagues work behind her" loading="lazy"></div>
+      <div>
+        <p class="text-sm font-medium text-honey">Why it matters</p>
+        <h2 class="mt-3 font-display text-4xl leading-tight sm:text-5xl">Present at work.<br>Absent in mind.</h2>
+        <p class="mt-6 max-w-xl text-lg leading-relaxed text-ink/75">Burnout rarely announces itself. It shows up as late replies, sick days and good people going quiet. Staff won't use support they think HR can see, so Mindora keeps every session confidential. You see totals, never names.</p>
+      </div>
+    </section>
+
+    <!-- Plan calculator -->
+    <section class="mx-auto max-w-site px-5 pt-16 lg:px-8" data-team-calc aria-labelledby="calc-title">
+      <div class="grid gap-8 rounded-[2rem] bg-pine p-8 text-white lg:grid-cols-[1fr_1.2fr] lg:p-12">
+        <div>
+          <p class="text-sm font-medium text-amber">Staff wellbeing plan</p>
+          <h2 id="calc-title" class="mt-3 font-display text-4xl leading-tight">Plan for your team</h2>
+          <p class="mt-4 max-w-md text-white/80">Enter your headcount to see the monthly plan. Psychiatry is not part of company plans yet.</p>
+          <label class="mt-8 block text-sm text-white/80" for="team-size">Number of staff</label>
+          <input id="team-size" class="team-input mt-2" type="number" min="1" max="10000" value="25" inputmode="numeric">
+          <a href="contact.html?topic=organization" class="mt-8 block w-fit rounded-full bg-white px-7 py-3.5 text-pine hover:bg-dawn">Book a call about your team</a>
+        </div>
+        <div class="rounded-3xl bg-white/10 p-6 sm:p-8" data-team-out aria-live="polite"></div>
       </div>
     </section>
 
@@ -49,6 +74,7 @@
         <h2 class="font-display text-4xl">Wellness workshops</h2>
         <div>
           <p class="text-lg leading-relaxed text-ink/75">Practical 60–90 minute sessions, online or on site, led by a licensed professional.</p>
+          <div class="photo mt-2 mb-6 aspect-[16/9] rounded-2xl"><img src="assets/images/student-on-campus.jpg" alt="A student sitting alone on a campus bench" loading="lazy"></div>
           <ul class="mt-5 space-y-2 text-ink/75">
             <li>Burnout and resilience</li>
             <li>Managing stress and anxiety at work</li>

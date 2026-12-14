@@ -4,11 +4,19 @@
    ========================================================= */
 
 const CONFIG = {
-  // Portals — staging links for now; switch to mindora.africa subdomains later
-  patientPortalUrl: "https://mindora-staging-app.onrender.com/",
-  patientSignupUrl: "https://mindora-staging-app.onrender.com/",
-  professionalPortalUrl: "https://mindora-staging-pro.onrender.com/",
-  professionalJoinUrl: "https://mindora-staging-pro.onrender.com/",
+  // Portals — live on mindora.africa subdomains
+  patientPortalUrl: "https://app.mindora.africa/",
+  patientSignupUrl: "https://app.mindora.africa/",
+  professionalPortalUrl: "https://pro.mindora.africa/",
+  professionalJoinUrl: "https://pro.mindora.africa/",
+
+  // Support WhatsApp (floating button on every page). Digits only, country code first.
+  whatsappSupport: "254701034620",
+  whatsappMessage: "Hello Mindora, I'd like to know more about booking a session.",
+
+  // Mindora Stories on Substack — paste the publication URL when it exists
+  // (e.g. "https://mindorastories.substack.com"). Empty = subscribe button hidden.
+  substackUrl: "",
 
   // Contact form delivery (FormSubmit — no backend needed)
   contactRecipient: "info@mindora.africa",
@@ -373,6 +381,121 @@ function initContactForm() {
   });
 }
 
+/* ---------- WhatsApp support button ---------- */
+function initWhatsApp() {
+  if (!CONFIG.whatsappSupport) return;
+  const a = document.createElement("a");
+  a.href = `https://wa.me/${CONFIG.whatsappSupport}?text=${encodeURIComponent(CONFIG.whatsappMessage)}`;
+  a.target = "_blank";
+  a.rel = "noopener";
+  a.className = "wa-float";
+  a.setAttribute("aria-label", "Chat with Mindora support on WhatsApp");
+  a.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true" class="h-6 w-6"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>Chat with us</span>`;
+  document.body.appendChild(a);
+}
+
+/* ---------- "Where do I start?" guide ---------- */
+function initGuide() {
+  const root = document.querySelector("[data-guide]");
+  if (!root) return;
+  const steps = [...root.querySelectorAll("[data-guide-step]")];
+  const result = root.querySelector("[data-guide-result]");
+  const answers = {};
+  const show = (i) => steps.forEach((s, j) => (s.hidden = i !== j));
+
+  const finish = () => {
+    let html = "";
+    if (answers.safety === "yes") {
+      html = `<p class="font-display text-2xl">Please reach out for support right now.</p>
+        <p class="mt-3 text-ink/80">You don't have to go through this alone. Call <a href="tel:999" class="font-semibold underline">999 or 112</a>, or the Kenya Red Cross on <a href="tel:1199" class="font-semibold underline">1199</a> (free, 24 hours). Befrienders Kenya: <a href="tel:+254722178177" class="font-semibold underline">+254 722 178 177</a> (weekdays 9am–5pm).</p>
+        <p class="mt-3 text-ink/70">When you are safe, Mindora can connect you with a professional for ongoing support.</p>
+        <a href="resources.html" class="mt-6 inline-block rounded-full bg-pine px-6 py-3 text-white hover:bg-ink">All support lines</a>`;
+    } else {
+      const heavy = answers.long === "months" || answers.impact === "a-lot";
+      const substance = answers.topic === "substance";
+      const lead = heavy
+        ? "It sounds like this has been weighing on you for a while. Talking to a psychologist is a good next step."
+        : "Starting early is the best time to start. A short conversation with a professional can help you understand what you're feeling.";
+      const extra = substance
+        ? `<p class="mt-3 text-ink/75">For alcohol or drug use, NACADA's free 24-hour helpline is <a href="tel:1192" class="font-semibold underline">1192</a>. Mindora's professionals can support you too, without judgment.</p>`
+        : "";
+      html = `<p class="font-display text-2xl">Your suggested next step</p>
+        <p class="mt-3 text-ink/80">${lead}</p>${extra}
+        <ol class="mt-5 space-y-2 text-ink/80">
+          <li><span class="font-semibold">1.</span> Take the free screening (about 2 minutes, private).</li>
+          <li><span class="font-semibold">2.</span> Choose a verified professional and book a time.</li>
+          <li><span class="font-semibold">3.</span> Meet by video and pay by M-Pesa.</li>
+        </ol>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="${CONFIG.patientSignupUrl}" class="rounded-full bg-pine px-6 py-3 text-white hover:bg-ink">Start the free screening</a>
+          <button type="button" data-guide-restart class="rounded-full border border-pine px-6 py-3 text-pine hover:bg-white">Start again</button>
+        </div>`;
+    }
+    result.innerHTML = html + `<p class="mt-6 text-xs text-ink/60">This guide is a signpost, not a diagnosis. Your answers stay in your browser and are not sent to anyone.</p>`;
+    steps.forEach((s) => (s.hidden = true));
+    result.hidden = false;
+    const r = result.querySelector("[data-guide-restart]");
+    if (r) r.addEventListener("click", () => { result.hidden = true; show(0); });
+  };
+
+  root.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-answer]");
+    if (!b) return;
+    const step = b.closest("[data-guide-step]");
+    answers[step.dataset.guideStep] = b.dataset.answer;
+    if (step.dataset.guideStep === "safety" && b.dataset.answer === "yes") return finish();
+    const i = steps.indexOf(step);
+    if (i < steps.length - 1) {
+      show(i + 1);
+      steps[i + 1].querySelector("button")?.focus();
+    } else finish();
+  });
+  result.hidden = true;
+  show(0);
+}
+
+/* ---------- Team plan calculator (organizations) ---------- */
+function initTeamCalc() {
+  const root = document.querySelector("[data-team-calc]");
+  if (!root) return;
+  const input = root.querySelector("input");
+  const out = root.querySelector("[data-team-out]");
+  const kes = (n) => "KES " + n.toLocaleString("en-KE");
+  const PLANS = [
+    { max: 30, price: 80000, sessions: 20, name: "Up to 30 staff" },
+    { max: 50, price: 120000, sessions: 32, name: "31 to 50 staff" },
+    { max: 100, price: 200000, sessions: 55, name: "51 to 100 staff" },
+  ];
+  const render = () => {
+    const n = Math.max(1, Math.floor(Number(input.value) || 0));
+    const plan = PLANS.find((p) => n <= p.max);
+    if (!plan) {
+      out.innerHTML = `<p class="font-display text-3xl">A tailored plan</p>
+        <p class="mt-2 text-white/80">For teams of more than 100, we build a plan around your headcount, locations and needs.</p>`;
+      return;
+    }
+    out.innerHTML = `<p class="text-sm text-amber">${plan.name}</p>
+      <p class="mt-1 font-display text-4xl">${kes(plan.price)}<span class="text-lg text-white/70"> / month</span></p>
+      <ul class="mt-4 space-y-1.5 text-white/85">
+        <li>${plan.sessions} confidential sessions a month with licensed psychologists</li>
+        <li>Unlimited private wellbeing check-ins for every staff member</li>
+        <li>Monthly anonymous usage report — never names</li>
+        <li>Extra sessions ${kes(4000)} each · online group session ${kes(25000)}</li>
+      </ul>
+      <p class="mt-4 text-sm text-white/60">Suggested minimum: 3 months.</p>`;
+  };
+  input.addEventListener("input", render);
+  render();
+}
+
+/* ---------- Stories (Substack) ---------- */
+function initStories() {
+  document.querySelectorAll("[data-substack]").forEach((a) => {
+    if (CONFIG.substackUrl) { a.href = CONFIG.substackUrl; a.hidden = false; }
+    else a.hidden = true;
+  });
+}
+
 /* ---------- Boot ---------- */
 document.addEventListener("DOMContentLoaded", () => {
   renderHeader();
@@ -383,6 +506,10 @@ document.addEventListener("DOMContentLoaded", () => {
   initBreath();
   initSteps();
   initContactForm();
+  initGuide();
+  initTeamCalc();
+  initStories();
+  initWhatsApp();
   document.querySelectorAll("[data-year]").forEach((y) => (y.textContent = new Date().getFullYear()));
   document.querySelectorAll("[data-contact-email]").forEach((n) => (n.innerHTML = CONFIG.emails.map((e) => `<a href="mailto:${e}" class="underline">${e}</a>`).join("<br>")));
 });
