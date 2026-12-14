@@ -72,6 +72,7 @@ const NAV = [
     ],
   },
   { label: "How it works", href: "how-it-works.html" },
+  ...(CONFIG.substackUrl ? [{ label: "Stories", href: CONFIG.substackUrl, external: true }] : []),
   { label: "About", href: "about.html" },
   { label: "Resources", href: "resources.html" },
 ];
@@ -86,7 +87,8 @@ function renderHeader() {
   const desktopItems = NAV.map((item, i) => {
     const active = currentPage === item.href ? "text-pine" : "text-ink/80";
     if (!item.children) {
-      return `<li><a href="${item.href}" class="px-3 py-2 rounded-md hover:text-pine ${active}">${item.label}</a></li>`;
+      const ext = item.external ? ' target="_blank" rel="noopener"' : "";
+      return `<li><a href="${item.href}"${ext} class="px-3 py-2 rounded-md hover:text-pine ${active}">${item.label}</a></li>`;
     }
     const links = item.children
       .map(([t, h]) => `<li><a href="${h}" class="block rounded-md px-3 py-2 hover:bg-mist">${t}</a></li>`)
@@ -108,7 +110,8 @@ function renderHeader() {
           .map(([t, h]) => `<li><a href="${h}" class="block py-1.5">${t}</a></li>`)
           .join("")}</ul>`
       : "";
-    return `<li><a href="${item.href}" class="block py-2 text-lg font-display">${item.label}</a>${kids}</li>`;
+    const ext = item.external ? ' target="_blank" rel="noopener"' : "";
+    return `<li><a href="${item.href}"${ext} class="block py-2 text-lg font-display">${item.label}</a>${kids}</li>`;
   }).join("");
 
   el.innerHTML = `
@@ -196,7 +199,7 @@ function renderFooter() {
         <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           ${col("Care", NAV[0].children)}
           ${col("Organizations", NAV[1].children)}
-          ${col("Mindora", [["About", "about.html"], ["How it works", "how-it-works.html"], ["Get started", "get-started.html"], ["Contact", "contact.html"], ["Terms", "terms.html"], ["Privacy", "privacy.html"]])}
+          ${col("Mindora", [["About", "about.html"], ["How it works", "how-it-works.html"], ...(CONFIG.substackUrl ? [["Mindora Stories", CONFIG.substackUrl]] : []), ["Get started", "get-started.html"], ["Contact", "contact.html"], ["Terms", "terms.html"], ["Privacy", "privacy.html"]])}
           ${col("Support", [["Crisis resources", "resources.html"], ["Patient portal", CONFIG.patientPortalUrl], ["Professional portal", CONFIG.professionalPortalUrl]])}
         </div>
       </div>
