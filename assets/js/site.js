@@ -27,11 +27,12 @@ const CONFIG = {
   emails: ["info@mindora.africa"],
   address: ["Waiyaki Real Gardens", "Nairobi, Kenya"],
 
-  // Social links — paste the URLs when ready; empty = shown as "coming soon"
+  // Social links — empty = icon hidden
   social: {
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/company/mindora-africa/",
+    instagram: "https://www.instagram.com/mindoraltd",
+    x: "https://x.com/mindoraltd",
     tiktok: "",
-    instagram: "",
   },
 
   // Channels that are not live yet
@@ -48,6 +49,7 @@ const ICONS = {
   linkedin: `<svg viewBox="0 0 24 24" aria-hidden="true" class="h-5 w-5"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.7c0-1.36-.03-3.1-1.9-3.1-1.9 0-2.2 1.48-2.2 3v5.8H9z"/></svg>`,
   tiktok: `<svg viewBox="0 0 24 24" aria-hidden="true" class="h-5 w-5"><path fill="currentColor" d="M16.6 3c.3 2.2 1.6 3.7 3.9 3.9v3.2c-1.4.1-2.7-.3-3.9-1v6.1c0 3.9-3.3 6.4-6.8 5.6-4.3-1-5.5-6.6-2.2-9.2 1.2-.9 2.6-1.3 4.1-1.1v3.3c-.4-.1-.8-.2-1.2-.1-1.5.2-2.4 1.6-2 3 .4 1.6 2.4 2.3 3.7 1.3.6-.5.9-1.2.9-2V3h3.5z"/></svg>`,
   instagram: `<svg viewBox="0 0 24 24" aria-hidden="true" class="h-5 w-5"><path fill="currentColor" d="M12 7.3A4.7 4.7 0 1012 16.7 4.7 4.7 0 0012 7.3zm0 7.7a3 3 0 110-6 3 3 0 010 6zm6-7.9a1.1 1.1 0 11-2.2 0 1.1 1.1 0 012.2 0zM21 8.1c0-1.6-.4-3-1.6-4.1C18.3 2.8 16.9 2.5 15.3 2.4c-1.6-.1-5.1-.1-6.6 0-1.6.1-3 .4-4.1 1.6C3.4 5.1 3.1 6.5 3 8.1c-.1 1.6-.1 6.3 0 7.8.1 1.6.4 3 1.6 4.1 1.1 1.2 2.5 1.5 4.1 1.6 1.6.1 5.1.1 6.6 0 1.6-.1 3-.4 4.1-1.6 1.2-1.1 1.5-2.5 1.6-4.1.1-1.6.1-6.2 0-7.8zm-2 9.5a2.8 2.8 0 01-1.6 1.6c-1.1.4-3.7.3-5 .3s-3.9.1-5-.3a2.8 2.8 0 01-1.6-1.6c-.4-1.1-.3-3.7-.3-5s-.1-3.9.3-5A2.8 2.8 0 017.4 5.9c1.1-.4 3.7-.3 5-.3s3.9-.1 5 .3a2.8 2.8 0 011.6 1.6c.4 1.1.3 3.7.3 5s.1 3.9-.3 5z"/></svg>`,
+  x: `<svg viewBox="0 0 24 24" aria-hidden="true" class="h-4 w-4"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>`,
 };
 
 /* ---------- Navigation data ---------- */
@@ -156,20 +158,20 @@ function renderHeader() {
         <a href="${CONFIG.professionalPortalUrl}" class="rounded-full border border-pine px-5 py-3 text-center text-pine">Professional sign in</a>
         <a href="contact.html" class="rounded-full bg-pine px-5 py-3 text-center text-white">Get in touch</a>
       </div>
+      <div class="mt-6 flex gap-3 text-pine">${socialLinks().replaceAll("border-white/25", "border-pine/40").replaceAll("hover:bg-white/10", "hover:bg-white")}</div>
     </div>
   </header>`;
 }
 
 /* ---------- Footer ---------- */
+const SOCIAL_NAMES = { linkedin: "LinkedIn", instagram: "Instagram", x: "X", tiktok: "TikTok" };
+
 function socialLinks(extraClass = "") {
-  return Object.entries({ linkedin: "LinkedIn", tiktok: "TikTok", instagram: "Instagram" })
+  return Object.entries(SOCIAL_NAMES)
     .filter(([key]) => CONFIG.social[key])
     .map(([key, name]) => {
       const url = CONFIG.social[key];
-      const attrs = url
-        ? `href="${url}" target="_blank" rel="noopener" aria-label="Mindora on ${name}"`
-        : `href="#" aria-disabled="true" data-soon aria-label="${name} — link coming soon" title="Coming soon"`;
-      return `<a ${attrs} class="grid h-10 w-10 place-items-center rounded-full border border-white/25 hover:bg-white/10 ${extraClass}">${ICONS[key]}</a>`;
+      return `<a href="${url}" target="_blank" rel="noopener noreferrer" aria-label="Mindora on ${name}" title="Mindora on ${name}" class="grid h-10 w-10 place-items-center rounded-full border border-white/25 hover:bg-white/10 ${extraClass}">${ICONS[key]}</a>`;
     })
     .join("");
 }
@@ -194,7 +196,8 @@ function renderFooter() {
           <p class="mt-6"><a href="${CONFIG.phoneHref}" class="hover:underline">${CONFIG.phone}</a></p>
           <p class="mt-1 text-white/80">${CONFIG.emails.map((e) => `<a href="mailto:${e}" class="hover:underline">${e}</a>`).join("<br>")}</p>
           <p class="mt-3 text-white/60">${CONFIG.address.join("<br>")}</p>
-          <div class="mt-6 flex gap-3">${socialLinks()}</div>
+          <p class="mt-6 text-sm text-white/60">Follow Mindora</p>
+          <div class="mt-2 flex gap-3">${socialLinks()}</div>
         </div>
         <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           ${col("Care", NAV[0].children)}
