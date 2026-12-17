@@ -22,8 +22,8 @@ const CONFIG = {
   contactRecipient: "info@mindora.africa",
 
   // Contact details shown in the footer and contact page
-  phone: "+254 715 090 771",
-  phoneHref: "tel:+254715090771",
+  phone: "+254 701 034 620",
+  phoneHref: "tel:+254701034620",
   emails: ["info@mindora.africa"],
   address: ["Waiyaki Real Gardens", "Nairobi, Kenya"],
 
